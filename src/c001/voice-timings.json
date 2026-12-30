@@ -1,0 +1,844 @@
+{
+ "duration": 51.6,
+ "voiceEnd": 50.849,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.03,
+   "end": 4.834,
+   "words": [
+    {
+     "text": "Dicen",
+     "start": 0.03,
+     "end": 0.364,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 0.364,
+     "end": 0.552,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 0.552,
+     "end": 0.741,
+     "color": "white"
+    },
+    {
+     "text": "aroma",
+     "start": 0.741,
+     "end": 1.22,
+     "color": "yellow"
+    },
+    {
+     "text": "puede",
+     "start": 1.22,
+     "end": 1.554,
+     "color": "white"
+    },
+    {
+     "text": "contar",
+     "start": 1.554,
+     "end": 1.887,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 1.887,
+     "end": 2.221,
+     "color": "white"
+    },
+    {
+     "text": "historia",
+     "start": 2.221,
+     "end": 2.7,
+     "color": "yellow"
+    },
+    {
+     "text": "sin",
+     "start": 2.7,
+     "end": 2.888,
+     "color": "white"
+    },
+    {
+     "text": "pronunciar",
+     "start": 2.888,
+     "end": 3.53,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 3.53,
+     "end": 3.864,
+     "color": "white"
+    },
+    {
+     "text": "sola",
+     "start": 3.864,
+     "end": 4.197,
+     "color": "white"
+    },
+    {
+     "text": "palabra…",
+     "start": 4.197,
+     "end": 4.834,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 5.271,
+   "end": 6.727,
+   "words": [
+    {
+     "text": "Imagina",
+     "start": 5.271,
+     "end": 5.93,
+     "color": "white"
+    },
+    {
+     "text": "tres",
+     "start": 5.93,
+     "end": 6.129,
+     "color": "yellow"
+    },
+    {
+     "text": "personas,",
+     "start": 6.129,
+     "end": 6.727,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 7.022,
+   "end": 9.971,
+   "words": [
+    {
+     "text": "tres",
+     "start": 7.022,
+     "end": 7.26,
+     "color": "yellow"
+    },
+    {
+     "text": "destinos",
+     "start": 7.26,
+     "end": 7.864,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 7.864,
+     "end": 8.006,
+     "color": "white"
+    },
+    {
+     "text": "tres",
+     "start": 8.006,
+     "end": 8.36,
+     "color": "yellow"
+    },
+    {
+     "text": "formas",
+     "start": 8.36,
+     "end": 8.781,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 8.781,
+     "end": 9.019,
+     "color": "white"
+    },
+    {
+     "text": "dejar",
+     "start": 9.019,
+     "end": 9.44,
+     "color": "white"
+    },
+    {
+     "text": "huella.",
+     "start": 9.44,
+     "end": 9.971,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 10.255,
+   "end": 15.039,
+   "words": [
+    {
+     "text": "El",
+     "start": 10.255,
+     "end": 10.453,
+     "color": "white"
+    },
+    {
+     "text": "primero",
+     "start": 10.453,
+     "end": 10.956,
+     "color": "white"
+    },
+    {
+     "text": "llega",
+     "start": 10.956,
+     "end": 11.307,
+     "color": "white"
+    },
+    {
+     "text": "con",
+     "start": 11.307,
+     "end": 11.505,
+     "color": "white"
+    },
+    {
+     "text": "energía,",
+     "start": 11.505,
+     "end": 12.099,
+     "color": "yellow"
+    },
+    {
+     "text": "frescura",
+     "start": 12.099,
+     "end": 12.602,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 12.602,
+     "end": 12.648,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 12.648,
+     "end": 12.999,
+     "color": "white"
+    },
+    {
+     "text": "dulzura",
+     "start": 12.999,
+     "end": 13.502,
+     "color": "yellow"
+    },
+    {
+     "text": "imposible",
+     "start": 13.502,
+     "end": 14.246,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 14.246,
+     "end": 14.445,
+     "color": "white"
+    },
+    {
+     "text": "ignorar.",
+     "start": 14.445,
+     "end": 15.039,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 15.354,
+   "end": 16.803,
+   "words": [
+    {
+     "text": "Es",
+     "start": 15.354,
+     "end": 15.696,
+     "color": "white"
+    },
+    {
+     "text": "Mandarin",
+     "start": 15.696,
+     "end": 16.566,
+     "color": "red"
+    },
+    {
+     "text": "Sky.",
+     "start": 16.566,
+     "end": 16.803,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 17.15,
+   "end": 19.599,
+   "words": [
+    {
+     "text": "El",
+     "start": 17.15,
+     "end": 17.33,
+     "color": "white"
+    },
+    {
+     "text": "segundo",
+     "start": 17.33,
+     "end": 17.786,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 17.786,
+     "end": 17.966,
+     "color": "white"
+    },
+    {
+     "text": "necesita",
+     "start": 17.966,
+     "end": 18.561,
+     "color": "white"
+    },
+    {
+     "text": "llamar",
+     "start": 18.561,
+     "end": 18.88,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 18.88,
+     "end": 19.059,
+     "color": "white"
+    },
+    {
+     "text": "atención.",
+     "start": 19.059,
+     "end": 19.599,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 19.834,
+   "end": 21.465,
+   "words": [
+    {
+     "text": "Su",
+     "start": 19.834,
+     "end": 20.03,
+     "color": "white"
+    },
+    {
+     "text": "presencia",
+     "start": 20.03,
+     "end": 20.528,
+     "color": "yellow"
+    },
+    {
+     "text": "habla",
+     "start": 20.528,
+     "end": 20.982,
+     "color": "white"
+    },
+    {
+     "text": "por",
+     "start": 20.982,
+     "end": 21.178,
+     "color": "white"
+    },
+    {
+     "text": "él.",
+     "start": 21.178,
+     "end": 21.465,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 21.713,
+   "end": 22.517,
+   "words": [
+    {
+     "text": "Intenso,",
+     "start": 21.713,
+     "end": 22.517,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 22.749,
+   "end": 24.22,
+   "words": [
+    {
+     "text": "cálido",
+     "start": 22.749,
+     "end": 23.32,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 23.32,
+     "end": 23.372,
+     "color": "white"
+    },
+    {
+     "text": "envolvente.",
+     "start": 23.372,
+     "end": 24.22,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 24.472,
+   "end": 25.825,
+   "words": [
+    {
+     "text": "Es",
+     "start": 24.472,
+     "end": 24.717,
+     "color": "white"
+    },
+    {
+     "text": "Khamrah",
+     "start": 24.717,
+     "end": 25.278,
+     "color": "red"
+    },
+    {
+     "text": "Qahwa.",
+     "start": 25.278,
+     "end": 25.825,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 26.191,
+   "end": 27.451,
+   "words": [
+    {
+     "text": "Y",
+     "start": 26.191,
+     "end": 26.238,
+     "color": "white"
+    },
+    {
+     "text": "cuando",
+     "start": 26.238,
+     "end": 26.595,
+     "color": "white"
+    },
+    {
+     "text": "cae",
+     "start": 26.595,
+     "end": 26.798,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 26.798,
+     "end": 27.0,
+     "color": "white"
+    },
+    {
+     "text": "noche,",
+     "start": 27.0,
+     "end": 27.451,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 27.651,
+   "end": 30.268,
+   "words": [
+    {
+     "text": "aparece",
+     "start": 27.651,
+     "end": 28.235,
+     "color": "white"
+    },
+    {
+     "text": "alguien",
+     "start": 28.235,
+     "end": 28.547,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 28.547,
+     "end": 28.723,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 28.723,
+     "end": 28.9,
+     "color": "white"
+    },
+    {
+     "text": "pasa",
+     "start": 28.9,
+     "end": 29.331,
+     "color": "white"
+    },
+    {
+     "text": "desapercibido.",
+     "start": 29.331,
+     "end": 30.268,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 30.557,
+   "end": 32.28,
+   "words": [
+    {
+     "text": "Misterioso,",
+     "start": 30.557,
+     "end": 31.588,
+     "color": "yellow"
+    },
+    {
+     "text": "seductor",
+     "start": 31.588,
+     "end": 32.28,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 32.481,
+   "end": 33.222,
+   "words": [
+    {
+     "text": "y",
+     "start": 32.481,
+     "end": 32.524,
+     "color": "white"
+    },
+    {
+     "text": "decidido.",
+     "start": 32.524,
+     "end": 33.222,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 33.507,
+   "end": 35.35,
+   "words": [
+    {
+     "text": "Es",
+     "start": 33.507,
+     "end": 33.742,
+     "color": "white"
+    },
+    {
+     "text": "Afnan",
+     "start": 33.742,
+     "end": 34.285,
+     "color": "red"
+    },
+    {
+     "text": "9PM.",
+     "start": 34.285,
+     "end": 35.35,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 35.714,
+   "end": 36.877,
+   "words": [
+    {
+     "text": "Tres",
+     "start": 35.714,
+     "end": 35.898,
+     "color": "yellow"
+    },
+    {
+     "text": "personalidades.",
+     "start": 35.898,
+     "end": 36.877,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 37.136,
+   "end": 39.285,
+   "words": [
+    {
+     "text": "Tres",
+     "start": 37.136,
+     "end": 37.344,
+     "color": "yellow"
+    },
+    {
+     "text": "formas",
+     "start": 37.344,
+     "end": 37.713,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 37.713,
+     "end": 37.922,
+     "color": "white"
+    },
+    {
+     "text": "conquistar",
+     "start": 37.922,
+     "end": 38.451,
+     "color": "white"
+    },
+    {
+     "text": "los",
+     "start": 38.451,
+     "end": 38.66,
+     "color": "white"
+    },
+    {
+     "text": "sentidos.",
+     "start": 38.66,
+     "end": 39.285,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "start": 39.548,
+   "end": 41.158,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 39.548,
+     "end": 39.854,
+     "color": "white"
+    },
+    {
+     "text": "ahora",
+     "start": 39.854,
+     "end": 40.293,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 40.293,
+     "end": 40.466,
+     "color": "white"
+    },
+    {
+     "text": "pregunta",
+     "start": 40.466,
+     "end": 40.905,
+     "color": "yellow"
+    },
+    {
+     "text": "es…",
+     "start": 40.905,
+     "end": 41.158,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 41.475,
+   "end": 43.562,
+   "words": [
+    {
+     "text": "¿Cuál",
+     "start": 41.475,
+     "end": 41.651,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 41.651,
+     "end": 41.827,
+     "color": "white"
+    },
+    {
+     "text": "estas",
+     "start": 41.827,
+     "end": 42.139,
+     "color": "white"
+    },
+    {
+     "text": "historias",
+     "start": 42.139,
+     "end": 42.586,
+     "color": "yellow"
+    },
+    {
+     "text": "llevarías",
+     "start": 42.586,
+     "end": 43.033,
+     "color": "white"
+    },
+    {
+     "text": "contigo?",
+     "start": 43.033,
+     "end": 43.562,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 43.911,
+   "end": 45.637,
+   "words": [
+    {
+     "text": "No",
+     "start": 43.911,
+     "end": 44.07,
+     "color": "white"
+    },
+    {
+     "text": "elijas",
+     "start": 44.07,
+     "end": 44.474,
+     "color": "white"
+    },
+    {
+     "text": "solamente",
+     "start": 44.474,
+     "end": 45.0,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 45.0,
+     "end": 45.16,
+     "color": "white"
+    },
+    {
+     "text": "perfume.",
+     "start": 45.16,
+     "end": 45.637,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "start": 45.892,
+   "end": 47.936,
+   "words": [
+    {
+     "text": "Elige",
+     "start": 45.892,
+     "end": 46.475,
+     "color": "white"
+    },
+    {
+     "text": "cómo",
+     "start": 46.475,
+     "end": 46.777,
+     "color": "white"
+    },
+    {
+     "text": "quieres",
+     "start": 46.777,
+     "end": 47.08,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 47.08,
+     "end": 47.251,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 47.251,
+     "end": 47.422,
+     "color": "white"
+    },
+    {
+     "text": "recuerden.",
+     "start": 47.422,
+     "end": 47.936,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "start": 48.225,
+   "end": 50.849,
+   "words": [
+    {
+     "text": "Encuentra",
+     "start": 48.225,
+     "end": 48.699,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 48.699,
+     "end": 48.886,
+     "color": "white"
+    },
+    {
+     "text": "favorito",
+     "start": 48.886,
+     "end": 49.59,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 49.59,
+     "end": 49.633,
+     "color": "white"
+    },
+    {
+     "text": "haz",
+     "start": 49.633,
+     "end": 49.82,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 49.82,
+     "end": 50.007,
+     "color": "white"
+    },
+    {
+     "text": "pedido",
+     "start": 50.007,
+     "end": 50.576,
+     "color": "red"
+    },
+    {
+     "text": "hoy.",
+     "start": 50.576,
+     "end": 50.849,
+     "color": "red"
+    }
+   ]
+  }
+ ]
+}

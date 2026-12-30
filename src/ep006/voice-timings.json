@@ -1,0 +1,1185 @@
+{
+ "duration": 65.4,
+ "voiceEnd": 64.62,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.03,
+   "end": 4.112,
+   "words": [
+    {
+     "text": "¿Qué",
+     "start": 0.03,
+     "end": 0.222,
+     "color": "white"
+    },
+    {
+     "text": "pasaría",
+     "start": 0.222,
+     "end": 0.709,
+     "color": "white"
+    },
+    {
+     "text": "si",
+     "start": 0.709,
+     "end": 0.901,
+     "color": "white"
+    },
+    {
+     "text": "despertaras",
+     "start": 0.901,
+     "end": 1.537,
+     "color": "white"
+    },
+    {
+     "text": "con",
+     "start": 1.537,
+     "end": 1.837,
+     "color": "white"
+    },
+    {
+     "text": "todas",
+     "start": 1.837,
+     "end": 2.177,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 2.177,
+     "end": 2.369,
+     "color": "white"
+    },
+    {
+     "text": "habilidades",
+     "start": 2.369,
+     "end": 3.152,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 3.152,
+     "end": 3.344,
+     "color": "white"
+    },
+    {
+     "text": "Lionel",
+     "start": 3.344,
+     "end": 3.684,
+     "color": "cyan"
+    },
+    {
+     "text": "Messi,",
+     "start": 3.684,
+     "end": 4.112,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.294,
+   "end": 6.59,
+   "words": [
+    {
+     "text": "pero",
+     "start": 4.294,
+     "end": 4.632,
+     "color": "white"
+    },
+    {
+     "text": "solo",
+     "start": 4.632,
+     "end": 4.969,
+     "color": "white"
+    },
+    {
+     "text": "durante",
+     "start": 4.969,
+     "end": 5.454,
+     "color": "white"
+    },
+    {
+     "text": "24",
+     "start": 5.454,
+     "end": 6.164,
+     "color": "yellow"
+    },
+    {
+     "text": "horas?",
+     "start": 6.164,
+     "end": 6.59,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 6.978,
+   "end": 7.697,
+   "words": [
+    {
+     "text": "Hora",
+     "start": 6.978,
+     "end": 7.296,
+     "color": "cyan"
+    },
+    {
+     "text": "uno.",
+     "start": 7.296,
+     "end": 7.697,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 8.043,
+   "end": 10.548,
+   "words": [
+    {
+     "text": "El",
+     "start": 8.043,
+     "end": 8.196,
+     "color": "white"
+    },
+    {
+     "text": "balón",
+     "start": 8.196,
+     "end": 8.468,
+     "color": "white"
+    },
+    {
+     "text": "parece",
+     "start": 8.468,
+     "end": 8.857,
+     "color": "white"
+    },
+    {
+     "text": "estar",
+     "start": 8.857,
+     "end": 9.239,
+     "color": "white"
+    },
+    {
+     "text": "pegado",
+     "start": 9.239,
+     "end": 9.628,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 9.628,
+     "end": 9.781,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 9.781,
+     "end": 9.935,
+     "color": "white"
+    },
+    {
+     "text": "pie",
+     "start": 9.935,
+     "end": 10.088,
+     "color": "yellow"
+    },
+    {
+     "text": "izquierdo.",
+     "start": 10.088,
+     "end": 10.548,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 10.773,
+   "end": 13.923,
+   "words": [
+    {
+     "text": "Puedes",
+     "start": 10.773,
+     "end": 11.121,
+     "color": "white"
+    },
+    {
+     "text": "esquivar",
+     "start": 11.121,
+     "end": 11.621,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 11.621,
+     "end": 11.818,
+     "color": "white"
+    },
+    {
+     "text": "cualquiera",
+     "start": 11.818,
+     "end": 12.317,
+     "color": "white"
+    },
+    {
+     "text": "sin",
+     "start": 12.317,
+     "end": 12.514,
+     "color": "white"
+    },
+    {
+     "text": "siquiera",
+     "start": 12.514,
+     "end": 13.09,
+     "color": "white"
+    },
+    {
+     "text": "mirar",
+     "start": 13.09,
+     "end": 13.439,
+     "color": "white"
+    },
+    {
+     "text": "tus",
+     "start": 13.439,
+     "end": 13.635,
+     "color": "white"
+    },
+    {
+     "text": "pies.",
+     "start": 13.635,
+     "end": 13.923,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 14.277,
+   "end": 15.126,
+   "words": [
+    {
+     "text": "Hora",
+     "start": 14.277,
+     "end": 14.653,
+     "color": "cyan"
+    },
+    {
+     "text": "cinco.",
+     "start": 14.653,
+     "end": 15.126,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 15.378,
+   "end": 18.066,
+   "words": [
+    {
+     "text": "Tu",
+     "start": 15.378,
+     "end": 15.544,
+     "color": "white"
+    },
+    {
+     "text": "cerebro",
+     "start": 15.544,
+     "end": 15.967,
+     "color": "cyan"
+    },
+    {
+     "text": "anticipa",
+     "start": 15.967,
+     "end": 16.517,
+     "color": "white"
+    },
+    {
+     "text": "los",
+     "start": 16.517,
+     "end": 16.684,
+     "color": "white"
+    },
+    {
+     "text": "movimientos",
+     "start": 16.684,
+     "end": 17.234,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 17.234,
+     "end": 17.4,
+     "color": "white"
+    },
+    {
+     "text": "tus",
+     "start": 17.4,
+     "end": 17.567,
+     "color": "white"
+    },
+    {
+     "text": "rivales.",
+     "start": 17.567,
+     "end": 18.066,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 18.273,
+   "end": 20.959,
+   "words": [
+    {
+     "text": "Encuentras",
+     "start": 18.273,
+     "end": 18.823,
+     "color": "white"
+    },
+    {
+     "text": "espacios",
+     "start": 18.823,
+     "end": 19.443,
+     "color": "white"
+    },
+    {
+     "text": "donde",
+     "start": 19.443,
+     "end": 19.826,
+     "color": "white"
+    },
+    {
+     "text": "nadie",
+     "start": 19.826,
+     "end": 20.209,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 20.209,
+     "end": 20.426,
+     "color": "white"
+    },
+    {
+     "text": "los",
+     "start": 20.426,
+     "end": 20.643,
+     "color": "white"
+    },
+    {
+     "text": "ve.",
+     "start": 20.643,
+     "end": 20.959,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 21.306,
+   "end": 22.093,
+   "words": [
+    {
+     "text": "Hora",
+     "start": 21.306,
+     "end": 21.654,
+     "color": "cyan"
+    },
+    {
+     "text": "doce.",
+     "start": 21.654,
+     "end": 22.093,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 22.337,
+   "end": 24.215,
+   "words": [
+    {
+     "text": "Te",
+     "start": 22.337,
+     "end": 22.523,
+     "color": "white"
+    },
+    {
+     "text": "enfrentas",
+     "start": 22.523,
+     "end": 22.996,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 22.996,
+     "end": 23.183,
+     "color": "white"
+    },
+    {
+     "text": "cinco",
+     "start": 23.183,
+     "end": 23.513,
+     "color": "yellow"
+    },
+    {
+     "text": "defensores.",
+     "start": 23.513,
+     "end": 24.215,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 24.359,
+   "end": 28.504,
+   "words": [
+    {
+     "text": "Los",
+     "start": 24.359,
+     "end": 24.544,
+     "color": "white"
+    },
+    {
+     "text": "superas",
+     "start": 24.544,
+     "end": 25.012,
+     "color": "white"
+    },
+    {
+     "text": "uno",
+     "start": 25.012,
+     "end": 25.339,
+     "color": "white"
+    },
+    {
+     "text": "por",
+     "start": 25.339,
+     "end": 25.523,
+     "color": "white"
+    },
+    {
+     "text": "uno",
+     "start": 25.523,
+     "end": 25.85,
+     "color": "white"
+    },
+    {
+     "text": "y",
+     "start": 25.85,
+     "end": 25.892,
+     "color": "white"
+    },
+    {
+     "text": "marcas",
+     "start": 25.892,
+     "end": 26.219,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 26.219,
+     "end": 26.403,
+     "color": "white"
+    },
+    {
+     "text": "gol",
+     "start": 26.403,
+     "end": 26.588,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 26.588,
+     "end": 26.772,
+     "color": "white"
+    },
+    {
+     "text": "deja",
+     "start": 26.772,
+     "end": 27.099,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 27.099,
+     "end": 27.439,
+     "color": "white"
+    },
+    {
+     "text": "todos",
+     "start": 27.439,
+     "end": 27.766,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 27.766,
+     "end": 27.95,
+     "color": "white"
+    },
+    {
+     "text": "silencio.",
+     "start": 27.95,
+     "end": 28.504,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 28.857,
+   "end": 29.693,
+   "words": [
+    {
+     "text": "Hora",
+     "start": 28.857,
+     "end": 29.227,
+     "color": "cyan"
+    },
+    {
+     "text": "veinte.",
+     "start": 29.227,
+     "end": 29.693,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 12,
+   "start": 29.951,
+   "end": 31.495,
+   "words": [
+    {
+     "text": "Todo",
+     "start": 29.951,
+     "end": 30.248,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 30.248,
+     "end": 30.416,
+     "color": "white"
+    },
+    {
+     "text": "mundo",
+     "start": 30.416,
+     "end": 30.713,
+     "color": "white"
+    },
+    {
+     "text": "habla",
+     "start": 30.713,
+     "end": 31.009,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 31.009,
+     "end": 31.177,
+     "color": "white"
+    },
+    {
+     "text": "ti.",
+     "start": 31.177,
+     "end": 31.495,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 13,
+   "start": 31.697,
+   "end": 33.784,
+   "words": [
+    {
+     "text": "Los",
+     "start": 31.697,
+     "end": 31.883,
+     "color": "white"
+    },
+    {
+     "text": "mejores",
+     "start": 31.883,
+     "end": 32.355,
+     "color": "white"
+    },
+    {
+     "text": "clubes",
+     "start": 32.355,
+     "end": 32.683,
+     "color": "white"
+    },
+    {
+     "text": "quieren",
+     "start": 32.683,
+     "end": 33.012,
+     "color": "white"
+    },
+    {
+     "text": "contratarte.",
+     "start": 33.012,
+     "end": 33.784,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 14,
+   "start": 34.032,
+   "end": 35.895,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 34.032,
+     "end": 34.354,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 34.354,
+     "end": 34.536,
+     "color": "white"
+    },
+    {
+     "text": "queda",
+     "start": 34.536,
+     "end": 34.859,
+     "color": "white"
+    },
+    {
+     "text": "muy",
+     "start": 34.859,
+     "end": 35.166,
+     "color": "white"
+    },
+    {
+     "text": "poco",
+     "start": 35.166,
+     "end": 35.489,
+     "color": "white"
+    },
+    {
+     "text": "tiempo.",
+     "start": 35.489,
+     "end": 35.895,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "start": 36.191,
+   "end": 37.159,
+   "words": [
+    {
+     "text": "Hora",
+     "start": 36.191,
+     "end": 36.55,
+     "color": "cyan"
+    },
+    {
+     "text": "veintitrés.",
+     "start": 36.55,
+     "end": 37.159,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 16,
+   "start": 37.35,
+   "end": 38.774,
+   "words": [
+    {
+     "text": "Estás",
+     "start": 37.35,
+     "end": 37.653,
+     "color": "white"
+    },
+    {
+     "text": "jugando",
+     "start": 37.653,
+     "end": 38.088,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 38.088,
+     "end": 38.392,
+     "color": "white"
+    },
+    {
+     "text": "final.",
+     "start": 38.392,
+     "end": 38.774,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "start": 38.95,
+   "end": 39.864,
+   "words": [
+    {
+     "text": "Último",
+     "start": 38.95,
+     "end": 39.369,
+     "color": "yellow"
+    },
+    {
+     "text": "minuto.",
+     "start": 39.369,
+     "end": 39.864,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 18,
+   "start": 40.018,
+   "end": 42.452,
+   "words": [
+    {
+     "text": "Tienes",
+     "start": 40.018,
+     "end": 40.329,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 40.329,
+     "end": 40.505,
+     "color": "white"
+    },
+    {
+     "text": "penal",
+     "start": 40.505,
+     "end": 40.816,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 40.816,
+     "end": 40.992,
+     "color": "white"
+    },
+    {
+     "text": "podría",
+     "start": 40.992,
+     "end": 41.303,
+     "color": "white"
+    },
+    {
+     "text": "convertirte",
+     "start": 41.303,
+     "end": 41.884,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 41.884,
+     "end": 42.06,
+     "color": "white"
+    },
+    {
+     "text": "campeón.",
+     "start": 42.06,
+     "end": 42.452,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 19,
+   "start": 42.657,
+   "end": 45.065,
+   "words": [
+    {
+     "text": "Tomas",
+     "start": 42.657,
+     "end": 43.0,
+     "color": "white"
+    },
+    {
+     "text": "distancia,",
+     "start": 43.0,
+     "end": 43.581,
+     "color": "white"
+    },
+    {
+     "text": "corres",
+     "start": 43.581,
+     "end": 44.052,
+     "color": "white"
+    },
+    {
+     "text": "hacia",
+     "start": 44.052,
+     "end": 44.394,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 44.394,
+     "end": 44.588,
+     "color": "white"
+    },
+    {
+     "text": "balón",
+     "start": 44.588,
+     "end": 44.931,
+     "color": "white"
+    },
+    {
+     "text": "y...",
+     "start": 44.931,
+     "end": 45.065,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "start": 45.273,
+   "end": 47.166,
+   "words": [
+    {
+     "text": "¡Se",
+     "start": 45.273,
+     "end": 45.455,
+     "color": "white"
+    },
+    {
+     "text": "acabaron",
+     "start": 45.455,
+     "end": 46.058,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 46.058,
+     "end": 46.241,
+     "color": "white"
+    },
+    {
+     "text": "24",
+     "start": 46.241,
+     "end": 46.843,
+     "color": "red"
+    },
+    {
+     "text": "horas!",
+     "start": 46.843,
+     "end": 47.166,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "start": 47.355,
+   "end": 49.597,
+   "words": [
+    {
+     "text": "Disparas",
+     "start": 47.355,
+     "end": 47.845,
+     "color": "white"
+    },
+    {
+     "text": "directamente",
+     "start": 47.845,
+     "end": 48.632,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 48.632,
+     "end": 48.825,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 48.825,
+     "end": 49.018,
+     "color": "white"
+    },
+    {
+     "text": "tribunas.",
+     "start": 49.018,
+     "end": 49.597,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "start": 49.797,
+   "end": 53.178,
+   "words": [
+    {
+     "text": "De",
+     "start": 49.797,
+     "end": 50.005,
+     "color": "white"
+    },
+    {
+     "text": "héroe",
+     "start": 50.005,
+     "end": 50.374,
+     "color": "yellow"
+    },
+    {
+     "text": "mundial",
+     "start": 50.374,
+     "end": 50.743,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 50.743,
+     "end": 50.951,
+     "color": "white"
+    },
+    {
+     "text": "meme",
+     "start": 50.951,
+     "end": 51.32,
+     "color": "red"
+    },
+    {
+     "text": "de",
+     "start": 51.32,
+     "end": 51.528,
+     "color": "white"
+    },
+    {
+     "text": "Internet",
+     "start": 51.528,
+     "end": 52.057,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 52.057,
+     "end": 52.345,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 52.345,
+     "end": 52.553,
+     "color": "white"
+    },
+    {
+     "text": "segundo.",
+     "start": 52.553,
+     "end": 53.178,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 23,
+   "start": 53.438,
+   "end": 54.05,
+   "words": [
+    {
+     "text": "Ahora",
+     "start": 53.438,
+     "end": 53.764,
+     "color": "white"
+    },
+    {
+     "text": "dime,",
+     "start": 53.764,
+     "end": 54.05,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 24,
+   "start": 54.28,
+   "end": 58.041,
+   "words": [
+    {
+     "text": "¿preferirías",
+     "start": 54.28,
+     "end": 54.844,
+     "color": "white"
+    },
+    {
+     "text": "tener",
+     "start": 54.844,
+     "end": 55.146,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 55.146,
+     "end": 55.316,
+     "color": "white"
+    },
+    {
+     "text": "habilidades",
+     "start": 55.316,
+     "end": 56.011,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 56.011,
+     "end": 56.182,
+     "color": "white"
+    },
+    {
+     "text": "Messi",
+     "start": 56.182,
+     "end": 56.483,
+     "color": "cyan"
+    },
+    {
+     "text": "o",
+     "start": 56.483,
+     "end": 56.756,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 56.756,
+     "end": 56.926,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 56.926,
+     "end": 57.097,
+     "color": "white"
+    },
+    {
+     "text": "Cristiano",
+     "start": 57.097,
+     "end": 57.53,
+     "color": "red"
+    },
+    {
+     "text": "Ronaldo?",
+     "start": 57.53,
+     "end": 58.041,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 25,
+   "start": 58.242,
+   "end": 60.57,
+   "words": [
+    {
+     "text": "Suscríbete",
+     "start": 58.242,
+     "end": 59.169,
+     "color": "yellow"
+    },
+    {
+     "text": "a",
+     "start": 59.169,
+     "end": 59.449,
+     "color": "white"
+    },
+    {
+     "text": "Hipótesis",
+     "start": 59.449,
+     "end": 60.376,
+     "color": "cyan"
+    },
+    {
+     "text": "404,",
+     "start": 60.376,
+     "end": 60.57,
+     "color": "cyan"
+    }
+   ]
+  },
+  {
+   "i": 26,
+   "start": 60.773,
+   "end": 64.62,
+   "words": [
+    {
+     "text": "porque",
+     "start": 60.773,
+     "end": 61.082,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 61.082,
+     "end": 61.257,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 61.257,
+     "end": 61.431,
+     "color": "white"
+    },
+    {
+     "text": "próximo",
+     "start": 61.431,
+     "end": 61.875,
+     "color": "white"
+    },
+    {
+     "text": "video",
+     "start": 61.875,
+     "end": 62.282,
+     "color": "white"
+    },
+    {
+     "text": "podríamos",
+     "start": 62.282,
+     "end": 62.725,
+     "color": "white"
+    },
+    {
+     "text": "combinar",
+     "start": 62.725,
+     "end": 63.169,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 63.169,
+     "end": 63.343,
+     "color": "white"
+    },
+    {
+     "text": "habilidades",
+     "start": 63.343,
+     "end": 64.056,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 64.056,
+     "end": 64.23,
+     "color": "white"
+    },
+    {
+     "text": "ambos.",
+     "start": 64.23,
+     "end": 64.62,
+     "color": "white"
+    }
+   ]
+  }
+ ]
+}

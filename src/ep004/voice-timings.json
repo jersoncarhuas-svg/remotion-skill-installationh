@@ -1,0 +1,887 @@
+{
+ "duration": 52.5,
+ "voiceEnd": 51.443,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.03,
+   "end": 4.48,
+   "words": [
+    {
+     "text": "Si",
+     "start": 0.03,
+     "end": 0.199,
+     "color": "white"
+    },
+    {
+     "text": "cayeras",
+     "start": 0.199,
+     "end": 0.627,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 0.627,
+     "end": 0.796,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 0.796,
+     "end": 0.965,
+     "color": "white"
+    },
+    {
+     "text": "agujero",
+     "start": 0.965,
+     "end": 1.523,
+     "color": "red"
+    },
+    {
+     "text": "negro,",
+     "start": 1.523,
+     "end": 2.074,
+     "color": "red"
+    },
+    {
+     "text": "podrías",
+     "start": 2.074,
+     "end": 2.373,
+     "color": "white"
+    },
+    {
+     "text": "morir",
+     "start": 2.373,
+     "end": 2.672,
+     "color": "yellow"
+    },
+    {
+     "text": "convertido",
+     "start": 2.672,
+     "end": 3.326,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 3.326,
+     "end": 3.495,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 3.495,
+     "end": 3.664,
+     "color": "white"
+    },
+    {
+     "text": "espagueti.",
+     "start": 3.664,
+     "end": 4.48,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.754,
+   "end": 9.574,
+   "words": [
+    {
+     "text": "Y",
+     "start": 4.754,
+     "end": 4.795,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 4.795,
+     "end": 4.973,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 4.973,
+     "end": 5.15,
+     "color": "white"
+    },
+    {
+     "text": "extraño",
+     "start": 5.15,
+     "end": 5.601,
+     "color": "yellow"
+    },
+    {
+     "text": "es",
+     "start": 5.601,
+     "end": 5.778,
+     "color": "white"
+    },
+    {
+     "text": "que,",
+     "start": 5.778,
+     "end": 6.038,
+     "color": "white"
+    },
+    {
+     "text": "desde",
+     "start": 6.038,
+     "end": 6.352,
+     "color": "white"
+    },
+    {
+     "text": "lejos,",
+     "start": 6.352,
+     "end": 6.748,
+     "color": "white"
+    },
+    {
+     "text": "parecería",
+     "start": 6.748,
+     "end": 7.422,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 7.422,
+     "end": 7.599,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 7.599,
+     "end": 7.777,
+     "color": "white"
+    },
+    {
+     "text": "tiempo",
+     "start": 7.777,
+     "end": 8.163,
+     "color": "red"
+    },
+    {
+     "text": "se",
+     "start": 8.163,
+     "end": 8.341,
+     "color": "white"
+    },
+    {
+     "text": "detiene",
+     "start": 8.341,
+     "end": 8.914,
+     "color": "yellow"
+    },
+    {
+     "text": "para",
+     "start": 8.914,
+     "end": 9.229,
+     "color": "white"
+    },
+    {
+     "text": "ti.",
+     "start": 9.229,
+     "end": 9.574,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 9.945,
+   "end": 15.086,
+   "words": [
+    {
+     "text": "Al",
+     "start": 9.945,
+     "end": 10.14,
+     "color": "white"
+    },
+    {
+     "text": "acercarte,",
+     "start": 10.14,
+     "end": 10.874,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 10.874,
+     "end": 11.069,
+     "color": "white"
+    },
+    {
+     "text": "gravedad",
+     "start": 11.069,
+     "end": 11.564,
+     "color": "red"
+    },
+    {
+     "text": "podría",
+     "start": 11.564,
+     "end": 11.908,
+     "color": "white"
+    },
+    {
+     "text": "tirar",
+     "start": 11.908,
+     "end": 12.253,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 12.253,
+     "end": 12.448,
+     "color": "white"
+    },
+    {
+     "text": "tus",
+     "start": 12.448,
+     "end": 12.643,
+     "color": "white"
+    },
+    {
+     "text": "pies",
+     "start": 12.643,
+     "end": 12.838,
+     "color": "yellow"
+    },
+    {
+     "text": "con",
+     "start": 12.838,
+     "end": 13.033,
+     "color": "white"
+    },
+    {
+     "text": "mucha",
+     "start": 13.033,
+     "end": 13.377,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 13.377,
+     "end": 13.572,
+     "color": "white"
+    },
+    {
+     "text": "fuerza",
+     "start": 13.572,
+     "end": 13.917,
+     "color": "yellow"
+    },
+    {
+     "text": "que",
+     "start": 13.917,
+     "end": 14.112,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 14.112,
+     "end": 14.307,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 14.307,
+     "end": 14.501,
+     "color": "white"
+    },
+    {
+     "text": "cabeza.",
+     "start": 14.501,
+     "end": 15.086,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 15.331,
+   "end": 18.38,
+   "words": [
+    {
+     "text": "Tu",
+     "start": 15.331,
+     "end": 15.522,
+     "color": "white"
+    },
+    {
+     "text": "cuerpo",
+     "start": 15.522,
+     "end": 15.861,
+     "color": "white"
+    },
+    {
+     "text": "comenzaría",
+     "start": 15.861,
+     "end": 16.495,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 16.495,
+     "end": 16.686,
+     "color": "white"
+    },
+    {
+     "text": "estirarse",
+     "start": 16.686,
+     "end": 17.319,
+     "color": "yellow"
+    },
+    {
+     "text": "hasta",
+     "start": 17.319,
+     "end": 17.658,
+     "color": "white"
+    },
+    {
+     "text": "desgarrarse.",
+     "start": 17.658,
+     "end": 18.38,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 18.617,
+   "end": 21.58,
+   "words": [
+    {
+     "text": "Los",
+     "start": 18.617,
+     "end": 18.816,
+     "color": "white"
+    },
+    {
+     "text": "científicos",
+     "start": 18.816,
+     "end": 19.472,
+     "color": "white"
+    },
+    {
+     "text": "llaman",
+     "start": 19.472,
+     "end": 19.824,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 19.824,
+     "end": 20.022,
+     "color": "white"
+    },
+    {
+     "text": "esto",
+     "start": 20.022,
+     "end": 20.373,
+     "color": "white"
+    },
+    {
+     "text": "espaguetificación.",
+     "start": 20.373,
+     "end": 21.58,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 21.853,
+   "end": 29.621,
+   "words": [
+    {
+     "text": "Mientras",
+     "start": 21.853,
+     "end": 22.197,
+     "color": "white"
+    },
+    {
+     "text": "tanto,",
+     "start": 22.197,
+     "end": 22.632,
+     "color": "white"
+    },
+    {
+     "text": "alguien",
+     "start": 22.632,
+     "end": 23.095,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 23.095,
+     "end": 23.29,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 23.29,
+     "end": 23.484,
+     "color": "white"
+    },
+    {
+     "text": "observa",
+     "start": 23.484,
+     "end": 23.978,
+     "color": "yellow"
+    },
+    {
+     "text": "desde",
+     "start": 23.978,
+     "end": 24.323,
+     "color": "white"
+    },
+    {
+     "text": "lejos",
+     "start": 24.323,
+     "end": 24.667,
+     "color": "white"
+    },
+    {
+     "text": "vería",
+     "start": 24.667,
+     "end": 25.012,
+     "color": "white"
+    },
+    {
+     "text": "tus",
+     "start": 25.012,
+     "end": 25.206,
+     "color": "white"
+    },
+    {
+     "text": "movimientos",
+     "start": 25.206,
+     "end": 25.932,
+     "color": "white"
+    },
+    {
+     "text": "cada",
+     "start": 25.932,
+     "end": 26.276,
+     "color": "white"
+    },
+    {
+     "text": "vez",
+     "start": 26.276,
+     "end": 26.471,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 26.471,
+     "end": 26.665,
+     "color": "white"
+    },
+    {
+     "text": "lentos…",
+     "start": 26.665,
+     "end": 27.1,
+     "color": "yellow"
+    },
+    {
+     "text": "hasta",
+     "start": 27.1,
+     "end": 27.444,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 27.444,
+     "end": 27.854,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 27.854,
+     "end": 28.049,
+     "color": "white"
+    },
+    {
+     "text": "imagen",
+     "start": 28.049,
+     "end": 28.543,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 28.543,
+     "end": 28.738,
+     "color": "white"
+    },
+    {
+     "text": "desvaneciera.",
+     "start": 28.738,
+     "end": 29.621,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 29.894,
+   "end": 33.29,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 29.894,
+     "end": 30.22,
+     "color": "white"
+    },
+    {
+     "text": "para",
+     "start": 30.22,
+     "end": 30.546,
+     "color": "white"
+    },
+    {
+     "text": "ti,",
+     "start": 30.546,
+     "end": 31.009,
+     "color": "yellow"
+    },
+    {
+     "text": "el",
+     "start": 31.009,
+     "end": 31.193,
+     "color": "white"
+    },
+    {
+     "text": "tiempo",
+     "start": 31.193,
+     "end": 31.519,
+     "color": "white"
+    },
+    {
+     "text": "seguiría",
+     "start": 31.519,
+     "end": 31.987,
+     "color": "white"
+    },
+    {
+     "text": "avanzando",
+     "start": 31.987,
+     "end": 32.596,
+     "color": "white"
+    },
+    {
+     "text": "normalmente.",
+     "start": 32.596,
+     "end": 33.29,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 33.593,
+   "end": 39.19,
+   "words": [
+    {
+     "text": "Al",
+     "start": 33.593,
+     "end": 33.776,
+     "color": "white"
+    },
+    {
+     "text": "cruzar",
+     "start": 33.776,
+     "end": 34.099,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 34.099,
+     "end": 34.282,
+     "color": "white"
+    },
+    {
+     "text": "horizonte",
+     "start": 34.282,
+     "end": 34.887,
+     "color": "yellow"
+    },
+    {
+     "text": "de",
+     "start": 34.887,
+     "end": 35.07,
+     "color": "yellow"
+    },
+    {
+     "text": "sucesos,",
+     "start": 35.07,
+     "end": 35.618,
+     "color": "yellow"
+    },
+    {
+     "text": "no",
+     "start": 35.618,
+     "end": 35.801,
+     "color": "white"
+    },
+    {
+     "text": "habría",
+     "start": 35.801,
+     "end": 36.125,
+     "color": "white"
+    },
+    {
+     "text": "vuelta",
+     "start": 36.125,
+     "end": 36.448,
+     "color": "red"
+    },
+    {
+     "text": "atrás.",
+     "start": 36.448,
+     "end": 36.93,
+     "color": "red"
+    },
+    {
+     "text": "Ni",
+     "start": 36.93,
+     "end": 37.113,
+     "color": "white"
+    },
+    {
+     "text": "siquiera",
+     "start": 37.113,
+     "end": 37.799,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 37.799,
+     "end": 37.982,
+     "color": "white"
+    },
+    {
+     "text": "luz",
+     "start": 37.982,
+     "end": 38.165,
+     "color": "yellow"
+    },
+    {
+     "text": "puede",
+     "start": 38.165,
+     "end": 38.566,
+     "color": "white"
+    },
+    {
+     "text": "escapar.",
+     "start": 38.566,
+     "end": 39.19,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 39.488,
+   "end": 41.049,
+   "words": [
+    {
+     "text": "¿Y",
+     "start": 39.488,
+     "end": 39.529,
+     "color": "white"
+    },
+    {
+     "text": "qué",
+     "start": 39.529,
+     "end": 39.707,
+     "color": "white"
+    },
+    {
+     "text": "encontrarías",
+     "start": 39.707,
+     "end": 40.296,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 40.296,
+     "end": 40.474,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 40.474,
+     "end": 40.652,
+     "color": "white"
+    },
+    {
+     "text": "centro?",
+     "start": 40.652,
+     "end": 41.049,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 41.377,
+   "end": 44.273,
+   "words": [
+    {
+     "text": "Ni",
+     "start": 41.377,
+     "end": 41.544,
+     "color": "white"
+    },
+    {
+     "text": "siquiera",
+     "start": 41.544,
+     "end": 41.967,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 41.967,
+     "end": 42.134,
+     "color": "white"
+    },
+    {
+     "text": "ciencia",
+     "start": 42.134,
+     "end": 42.428,
+     "color": "yellow"
+    },
+    {
+     "text": "tiene",
+     "start": 42.428,
+     "end": 42.723,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 42.723,
+     "end": 43.018,
+     "color": "white"
+    },
+    {
+     "text": "respuesta",
+     "start": 43.018,
+     "end": 43.516,
+     "color": "white"
+    },
+    {
+     "text": "definitiva.",
+     "start": 43.516,
+     "end": 44.273,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 44.584,
+   "end": 51.443,
+   "words": [
+    {
+     "text": "Comparte",
+     "start": 44.584,
+     "end": 45.034,
+     "color": "red"
+    },
+    {
+     "text": "esto",
+     "start": 45.034,
+     "end": 45.347,
+     "color": "white"
+    },
+    {
+     "text": "con",
+     "start": 45.347,
+     "end": 45.525,
+     "color": "white"
+    },
+    {
+     "text": "quien",
+     "start": 45.525,
+     "end": 45.702,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 45.702,
+     "end": 45.879,
+     "color": "white"
+    },
+    {
+     "text": "atrevería",
+     "start": 45.879,
+     "end": 46.465,
+     "color": "yellow"
+    },
+    {
+     "text": "a",
+     "start": 46.465,
+     "end": 46.643,
+     "color": "white"
+    },
+    {
+     "text": "acompañarte.",
+     "start": 46.643,
+     "end": 47.697,
+     "color": "white"
+    },
+    {
+     "text": "Suscríbete:",
+     "start": 47.697,
+     "end": 48.58,
+     "color": "yellow"
+    },
+    {
+     "text": "la",
+     "start": 48.58,
+     "end": 48.757,
+     "color": "white"
+    },
+    {
+     "text": "próxima",
+     "start": 48.757,
+     "end": 49.207,
+     "color": "white"
+    },
+    {
+     "text": "hipótesis",
+     "start": 49.207,
+     "end": 49.793,
+     "color": "white"
+    },
+    {
+     "text": "podría",
+     "start": 49.793,
+     "end": 50.107,
+     "color": "white"
+    },
+    {
+     "text": "ser",
+     "start": 50.107,
+     "end": 50.284,
+     "color": "white"
+    },
+    {
+     "text": "aún",
+     "start": 50.284,
+     "end": 50.461,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 50.461,
+     "end": 50.639,
+     "color": "white"
+    },
+    {
+     "text": "aterradora.",
+     "start": 50.639,
+     "end": 51.443,
+     "color": "red"
+    }
+   ]
+  }
+ ]
+}

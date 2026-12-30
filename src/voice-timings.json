@@ -1,0 +1,762 @@
+{
+ "duration": 52.71,
+ "voiceEnd": 50.502,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.096,
+   "end": 2.632,
+   "words": [
+    {
+     "text": "¿Qué",
+     "start": 0.096,
+     "end": 0.307,
+     "color": "white"
+    },
+    {
+     "text": "pasaría",
+     "start": 0.307,
+     "end": 0.844,
+     "color": "white"
+    },
+    {
+     "text": "si",
+     "start": 0.844,
+     "end": 1.055,
+     "color": "white"
+    },
+    {
+     "text": "nunca",
+     "start": 1.055,
+     "end": 1.429,
+     "color": "yellow"
+    },
+    {
+     "text": "volvieras",
+     "start": 1.429,
+     "end": 1.965,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 1.965,
+     "end": 2.177,
+     "color": "white"
+    },
+    {
+     "text": "dormir?",
+     "start": 2.177,
+     "end": 2.632,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 3.076,
+   "end": 7.357,
+   "words": [
+    {
+     "text": "Durante",
+     "start": 3.076,
+     "end": 3.505,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 3.505,
+     "end": 3.675,
+     "color": "white"
+    },
+    {
+     "text": "primeras",
+     "start": 3.675,
+     "end": 4.104,
+     "color": "white"
+    },
+    {
+     "text": "24",
+     "start": 4.104,
+     "end": 4.664,
+     "color": "yellow"
+    },
+    {
+     "text": "horas,",
+     "start": 4.664,
+     "end": 5.028,
+     "color": "yellow"
+    },
+    {
+     "text": "tu",
+     "start": 5.028,
+     "end": 5.197,
+     "color": "white"
+    },
+    {
+     "text": "cerebro",
+     "start": 5.197,
+     "end": 5.627,
+     "color": "red"
+    },
+    {
+     "text": "comenzaría",
+     "start": 5.627,
+     "end": 6.186,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 6.186,
+     "end": 6.355,
+     "color": "white"
+    },
+    {
+     "text": "cometer",
+     "start": 6.355,
+     "end": 6.862,
+     "color": "white"
+    },
+    {
+     "text": "errores.",
+     "start": 6.862,
+     "end": 7.357,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 7.529,
+   "end": 12.793,
+   "words": [
+    {
+     "text": "Reaccionarías",
+     "start": 7.529,
+     "end": 8.43,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 8.43,
+     "end": 8.703,
+     "color": "white"
+    },
+    {
+     "text": "lento,",
+     "start": 8.703,
+     "end": 9.29,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 9.29,
+     "end": 9.438,
+     "color": "white"
+    },
+    {
+     "text": "concentrarte",
+     "start": 9.438,
+     "end": 10.339,
+     "color": "yellow"
+    },
+    {
+     "text": "sería",
+     "start": 10.339,
+     "end": 10.821,
+     "color": "white"
+    },
+    {
+     "text": "cada",
+     "start": 10.821,
+     "end": 11.452,
+     "color": "white"
+    },
+    {
+     "text": "vez",
+     "start": 11.452,
+     "end": 11.724,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 11.724,
+     "end": 11.997,
+     "color": "white"
+    },
+    {
+     "text": "difícil.",
+     "start": 11.997,
+     "end": 12.793,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 13.252,
+   "end": 17.334,
+   "words": [
+    {
+     "text": "Después",
+     "start": 13.252,
+     "end": 13.635,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 13.635,
+     "end": 13.851,
+     "color": "white"
+    },
+    {
+     "text": "48",
+     "start": 13.851,
+     "end": 14.733,
+     "color": "yellow"
+    },
+    {
+     "text": "horas,",
+     "start": 14.733,
+     "end": 15.199,
+     "color": "yellow"
+    },
+    {
+     "text": "podrías",
+     "start": 15.199,
+     "end": 15.581,
+     "color": "white"
+    },
+    {
+     "text": "experimentar",
+     "start": 15.581,
+     "end": 16.463,
+     "color": "white"
+    },
+    {
+     "text": "microsueños.",
+     "start": 16.463,
+     "end": 17.334,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 17.746,
+   "end": 22.194,
+   "words": [
+    {
+     "text": "Tu",
+     "start": 17.746,
+     "end": 17.924,
+     "color": "white"
+    },
+    {
+     "text": "cerebro",
+     "start": 17.924,
+     "end": 18.377,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 18.377,
+     "end": 18.555,
+     "color": "white"
+    },
+    {
+     "text": "apagaría",
+     "start": 18.555,
+     "end": 19.144,
+     "color": "red"
+    },
+    {
+     "text": "durante",
+     "start": 19.144,
+     "end": 19.597,
+     "color": "white"
+    },
+    {
+     "text": "unos",
+     "start": 19.597,
+     "end": 19.912,
+     "color": "white"
+    },
+    {
+     "text": "segundos,",
+     "start": 19.912,
+     "end": 20.433,
+     "color": "white"
+    },
+    {
+     "text": "incluso",
+     "start": 20.433,
+     "end": 20.96,
+     "color": "white"
+    },
+    {
+     "text": "sin",
+     "start": 20.96,
+     "end": 21.138,
+     "color": "yellow"
+    },
+    {
+     "text": "que",
+     "start": 21.138,
+     "end": 21.317,
+     "color": "yellow"
+    },
+    {
+     "text": "te",
+     "start": 21.317,
+     "end": 21.495,
+     "color": "yellow"
+    },
+    {
+     "text": "dieras",
+     "start": 21.495,
+     "end": 21.81,
+     "color": "yellow"
+    },
+    {
+     "text": "cuenta.",
+     "start": 21.81,
+     "end": 22.194,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 22.706,
+   "end": 27.485,
+   "words": [
+    {
+     "text": "Al",
+     "start": 22.706,
+     "end": 22.904,
+     "color": "white"
+    },
+    {
+     "text": "llegar",
+     "start": 22.904,
+     "end": 23.254,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 23.254,
+     "end": 23.452,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 23.452,
+     "end": 23.65,
+     "color": "white"
+    },
+    {
+     "text": "72",
+     "start": 23.65,
+     "end": 24.305,
+     "color": "yellow"
+    },
+    {
+     "text": "horas,",
+     "start": 24.305,
+     "end": 24.817,
+     "color": "yellow"
+    },
+    {
+     "text": "podrías",
+     "start": 24.817,
+     "end": 25.167,
+     "color": "white"
+    },
+    {
+     "text": "comenzar",
+     "start": 25.167,
+     "end": 25.669,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 25.669,
+     "end": 25.963,
+     "color": "white"
+    },
+    {
+     "text": "ver",
+     "start": 25.963,
+     "end": 26.16,
+     "color": "white"
+    },
+    {
+     "text": "cosas",
+     "start": 26.16,
+     "end": 26.511,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 26.511,
+     "end": 26.709,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 26.709,
+     "end": 26.906,
+     "color": "red"
+    },
+    {
+     "text": "existen.",
+     "start": 26.906,
+     "end": 27.485,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 27.968,
+   "end": 32.875,
+   "words": [
+    {
+     "text": "Tu",
+     "start": 27.968,
+     "end": 28.18,
+     "color": "white"
+    },
+    {
+     "text": "memoria",
+     "start": 28.18,
+     "end": 28.719,
+     "color": "red"
+    },
+    {
+     "text": "fallaría,",
+     "start": 28.719,
+     "end": 29.43,
+     "color": "red"
+    },
+    {
+     "text": "y",
+     "start": 29.43,
+     "end": 29.479,
+     "color": "white"
+    },
+    {
+     "text": "distinguir",
+     "start": 29.479,
+     "end": 30.018,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 30.018,
+     "end": 30.23,
+     "color": "white"
+    },
+    {
+     "text": "realidad",
+     "start": 30.23,
+     "end": 30.769,
+     "color": "yellow"
+    },
+    {
+     "text": "sería",
+     "start": 30.769,
+     "end": 31.291,
+     "color": "white"
+    },
+    {
+     "text": "cada",
+     "start": 31.291,
+     "end": 31.667,
+     "color": "white"
+    },
+    {
+     "text": "vez",
+     "start": 31.667,
+     "end": 31.879,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 31.879,
+     "end": 32.091,
+     "color": "white"
+    },
+    {
+     "text": "complicado.",
+     "start": 32.091,
+     "end": 32.875,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 33.423,
+   "end": 38.731,
+   "words": [
+    {
+     "text": "Con",
+     "start": 33.423,
+     "end": 33.614,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 33.614,
+     "end": 33.804,
+     "color": "white"
+    },
+    {
+     "text": "paso",
+     "start": 33.804,
+     "end": 34.141,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 34.141,
+     "end": 34.332,
+     "color": "white"
+    },
+    {
+     "text": "los",
+     "start": 34.332,
+     "end": 34.523,
+     "color": "white"
+    },
+    {
+     "text": "días,",
+     "start": 34.523,
+     "end": 34.787,
+     "color": "white"
+    },
+    {
+     "text": "tu",
+     "start": 34.787,
+     "end": 34.977,
+     "color": "white"
+    },
+    {
+     "text": "organismo",
+     "start": 34.977,
+     "end": 35.608,
+     "color": "white"
+    },
+    {
+     "text": "tendría",
+     "start": 35.608,
+     "end": 35.945,
+     "color": "white"
+    },
+    {
+     "text": "dificultades",
+     "start": 35.945,
+     "end": 36.722,
+     "color": "white"
+    },
+    {
+     "text": "para",
+     "start": 36.722,
+     "end": 37.059,
+     "color": "white"
+    },
+    {
+     "text": "regular",
+     "start": 37.059,
+     "end": 37.543,
+     "color": "white"
+    },
+    {
+     "text": "funciones",
+     "start": 37.543,
+     "end": 38.027,
+     "color": "yellow"
+    },
+    {
+     "text": "esenciales.",
+     "start": 38.027,
+     "end": 38.731,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 39.238,
+   "end": 41.02,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 39.238,
+     "end": 39.612,
+     "color": "white"
+    },
+    {
+     "text": "aquí",
+     "start": 39.612,
+     "end": 39.914,
+     "color": "white"
+    },
+    {
+     "text": "viene",
+     "start": 39.914,
+     "end": 40.217,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 40.217,
+     "end": 40.388,
+     "color": "white"
+    },
+    {
+     "text": "sorprendente:",
+     "start": 40.388,
+     "end": 41.02,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 41.535,
+   "end": 45.973,
+   "words": [
+    {
+     "text": "tu",
+     "start": 41.535,
+     "end": 41.742,
+     "color": "white"
+    },
+    {
+     "text": "cerebro",
+     "start": 41.742,
+     "end": 42.266,
+     "color": "white"
+    },
+    {
+     "text": "intentaría",
+     "start": 42.266,
+     "end": 42.949,
+     "color": "white"
+    },
+    {
+     "text": "obligarte",
+     "start": 42.949,
+     "end": 43.633,
+     "color": "red"
+    },
+    {
+     "text": "a",
+     "start": 43.633,
+     "end": 43.839,
+     "color": "white"
+    },
+    {
+     "text": "dormir,",
+     "start": 43.839,
+     "end": 44.423,
+     "color": "white"
+    },
+    {
+     "text": "aunque",
+     "start": 44.423,
+     "end": 44.956,
+     "color": "white"
+    },
+    {
+     "text": "tú",
+     "start": 44.956,
+     "end": 45.163,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 45.163,
+     "end": 45.369,
+     "color": "yellow"
+    },
+    {
+     "text": "quisieras.",
+     "start": 45.369,
+     "end": 45.973,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 46.503,
+   "end": 48.095,
+   "words": [
+    {
+     "text": "Dormir",
+     "start": 46.503,
+     "end": 46.869,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 46.869,
+     "end": 47.076,
+     "color": "yellow"
+    },
+    {
+     "text": "es",
+     "start": 47.076,
+     "end": 47.283,
+     "color": "yellow"
+    },
+    {
+     "text": "una",
+     "start": 47.283,
+     "end": 47.649,
+     "color": "yellow"
+    },
+    {
+     "text": "opción.",
+     "start": 47.649,
+     "end": 48.095,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "start": 48.268,
+   "end": 50.502,
+   "words": [
+    {
+     "text": "Es",
+     "start": 48.268,
+     "end": 48.497,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 48.497,
+     "end": 48.901,
+     "color": "white"
+    },
+    {
+     "text": "necesidad",
+     "start": 48.901,
+     "end": 49.658,
+     "color": "red"
+    },
+    {
+     "text": "biológica.",
+     "start": 49.658,
+     "end": 50.502,
+     "color": "red"
+    }
+   ]
+  }
+ ]
+}

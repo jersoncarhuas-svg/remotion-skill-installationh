@@ -1,0 +1,905 @@
+{
+ "duration": 54.9,
+ "voiceEnd": 53.109,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.04,
+   "end": 3.671,
+   "words": [
+    {
+     "text": "¿Y",
+     "start": 0.04,
+     "end": 0.089,
+     "color": "white"
+    },
+    {
+     "text": "si",
+     "start": 0.089,
+     "end": 0.302,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 0.302,
+     "end": 0.514,
+     "color": "white"
+    },
+    {
+     "text": "Tierra",
+     "start": 0.514,
+     "end": 0.891,
+     "color": "yellow"
+    },
+    {
+     "text": "dejara",
+     "start": 0.891,
+     "end": 1.431,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 1.431,
+     "end": 1.643,
+     "color": "white"
+    },
+    {
+     "text": "girar…",
+     "start": 1.643,
+     "end": 2.28,
+     "color": "red"
+    },
+    {
+     "text": "solo",
+     "start": 2.28,
+     "end": 2.657,
+     "color": "white"
+    },
+    {
+     "text": "cinco",
+     "start": 2.657,
+     "end": 3.033,
+     "color": "yellow"
+    },
+    {
+     "text": "segundos?",
+     "start": 3.033,
+     "end": 3.671,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 4.005,
+   "end": 10.461,
+   "words": [
+    {
+     "text": "Ahora",
+     "start": 4.005,
+     "end": 4.487,
+     "color": "white"
+    },
+    {
+     "text": "mismo,",
+     "start": 4.487,
+     "end": 4.91,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 4.91,
+     "end": 5.1,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 5.1,
+     "end": 5.29,
+     "color": "white"
+    },
+    {
+     "text": "ecuador,",
+     "start": 5.29,
+     "end": 5.859,
+     "color": "yellow"
+    },
+    {
+     "text": "viajas",
+     "start": 5.859,
+     "end": 6.195,
+     "color": "white"
+    },
+    {
+     "text": "con",
+     "start": 6.195,
+     "end": 6.385,
+     "color": "white"
+    },
+    {
+     "text": "ella",
+     "start": 6.385,
+     "end": 6.72,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 6.72,
+     "end": 6.91,
+     "color": "white"
+    },
+    {
+     "text": "1.670",
+     "start": 6.91,
+     "end": 8.089,
+     "color": "yellow"
+    },
+    {
+     "text": "kilómetros",
+     "start": 8.089,
+     "end": 8.716,
+     "color": "yellow"
+    },
+    {
+     "text": "por",
+     "start": 8.716,
+     "end": 8.906,
+     "color": "yellow"
+    },
+    {
+     "text": "hora.",
+     "start": 8.906,
+     "end": 9.614,
+     "color": "yellow"
+    },
+    {
+     "text": "Y",
+     "start": 9.614,
+     "end": 9.658,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 9.658,
+     "end": 9.848,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 9.848,
+     "end": 10.038,
+     "color": "white"
+    },
+    {
+     "text": "sientes.",
+     "start": 10.038,
+     "end": 10.461,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 10.63,
+   "end": 17.761,
+   "words": [
+    {
+     "text": "Si",
+     "start": 10.63,
+     "end": 10.826,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 10.826,
+     "end": 11.022,
+     "color": "white"
+    },
+    {
+     "text": "planeta",
+     "start": 11.022,
+     "end": 11.519,
+     "color": "white"
+    },
+    {
+     "text": "frenara",
+     "start": 11.519,
+     "end": 12.017,
+     "color": "red"
+    },
+    {
+     "text": "de",
+     "start": 12.017,
+     "end": 12.213,
+     "color": "white"
+    },
+    {
+     "text": "golpe,",
+     "start": 12.213,
+     "end": 12.873,
+     "color": "red"
+    },
+    {
+     "text": "tú",
+     "start": 12.873,
+     "end": 13.069,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 13.069,
+     "end": 13.265,
+     "color": "yellow"
+    },
+    {
+     "text": "frenarías.",
+     "start": 13.265,
+     "end": 13.853,
+     "color": "yellow"
+    },
+    {
+     "text": "Saldrías",
+     "start": 13.853,
+     "end": 14.375,
+     "color": "white"
+    },
+    {
+     "text": "disparado",
+     "start": 14.375,
+     "end": 15.024,
+     "color": "red"
+    },
+    {
+     "text": "hacia",
+     "start": 15.024,
+     "end": 15.37,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 15.37,
+     "end": 15.566,
+     "color": "white"
+    },
+    {
+     "text": "este…",
+     "start": 15.566,
+     "end": 16.003,
+     "color": "yellow"
+    },
+    {
+     "text": "más",
+     "start": 16.003,
+     "end": 16.284,
+     "color": "white"
+    },
+    {
+     "text": "rápido",
+     "start": 16.284,
+     "end": 16.781,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 16.781,
+     "end": 16.977,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 16.977,
+     "end": 17.173,
+     "color": "white"
+    },
+    {
+     "text": "sonido.",
+     "start": 17.173,
+     "end": 17.761,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 17.965,
+   "end": 23.334,
+   "words": [
+    {
+     "text": "Personas,",
+     "start": 17.965,
+     "end": 18.569,
+     "color": "white"
+    },
+    {
+     "text": "autos,",
+     "start": 18.569,
+     "end": 19.018,
+     "color": "white"
+    },
+    {
+     "text": "árboles…",
+     "start": 19.018,
+     "end": 19.622,
+     "color": "white"
+    },
+    {
+     "text": "todo",
+     "start": 19.622,
+     "end": 19.978,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 19.978,
+     "end": 20.18,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 20.18,
+     "end": 20.507,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 20.507,
+     "end": 20.709,
+     "color": "white"
+    },
+    {
+     "text": "esté",
+     "start": 20.709,
+     "end": 21.065,
+     "color": "white"
+    },
+    {
+     "text": "sujeto",
+     "start": 21.065,
+     "end": 21.576,
+     "color": "yellow"
+    },
+    {
+     "text": "a",
+     "start": 21.576,
+     "end": 21.777,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 21.777,
+     "end": 21.978,
+     "color": "white"
+    },
+    {
+     "text": "roca,",
+     "start": 21.978,
+     "end": 22.575,
+     "color": "yellow"
+    },
+    {
+     "text": "arrastrado.",
+     "start": 22.575,
+     "end": 23.334,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 23.548,
+   "end": 30.059,
+   "words": [
+    {
+     "text": "El",
+     "start": 23.548,
+     "end": 23.761,
+     "color": "white"
+    },
+    {
+     "text": "aire",
+     "start": 23.761,
+     "end": 24.138,
+     "color": "yellow"
+    },
+    {
+     "text": "también",
+     "start": 24.138,
+     "end": 24.516,
+     "color": "white"
+    },
+    {
+     "text": "seguiría",
+     "start": 24.516,
+     "end": 25.057,
+     "color": "white"
+    },
+    {
+     "text": "avanzando:",
+     "start": 25.057,
+     "end": 26.031,
+     "color": "white"
+    },
+    {
+     "text": "vientos",
+     "start": 26.031,
+     "end": 26.408,
+     "color": "white"
+    },
+    {
+     "text": "cuatro",
+     "start": 26.408,
+     "end": 26.786,
+     "color": "yellow"
+    },
+    {
+     "text": "veces",
+     "start": 26.786,
+     "end": 27.163,
+     "color": "yellow"
+    },
+    {
+     "text": "más",
+     "start": 27.163,
+     "end": 27.376,
+     "color": "white"
+    },
+    {
+     "text": "fuertes",
+     "start": 27.376,
+     "end": 27.753,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 27.753,
+     "end": 27.966,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 27.966,
+     "end": 28.288,
+     "color": "white"
+    },
+    {
+     "text": "peor",
+     "start": 28.288,
+     "end": 28.501,
+     "color": "red"
+    },
+    {
+     "text": "ráfaga",
+     "start": 28.501,
+     "end": 29.042,
+     "color": "red"
+    },
+    {
+     "text": "jamás",
+     "start": 29.042,
+     "end": 29.419,
+     "color": "white"
+    },
+    {
+     "text": "medida.",
+     "start": 29.419,
+     "end": 30.059,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 30.278,
+   "end": 33.325,
+   "words": [
+    {
+     "text": "Los",
+     "start": 30.278,
+     "end": 30.482,
+     "color": "white"
+    },
+    {
+     "text": "edificios,",
+     "start": 30.482,
+     "end": 31.252,
+     "color": "yellow"
+    },
+    {
+     "text": "anclados",
+     "start": 31.252,
+     "end": 31.771,
+     "color": "white"
+    },
+    {
+     "text": "al",
+     "start": 31.771,
+     "end": 31.975,
+     "color": "white"
+    },
+    {
+     "text": "suelo,",
+     "start": 31.975,
+     "end": 32.431,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 32.431,
+     "end": 32.636,
+     "color": "white"
+    },
+    {
+     "text": "partirían.",
+     "start": 32.636,
+     "end": 33.325,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 33.576,
+   "end": 36.145,
+   "words": [
+    {
+     "text": "Y",
+     "start": 33.576,
+     "end": 33.624,
+     "color": "white"
+    },
+    {
+     "text": "los",
+     "start": 33.624,
+     "end": 33.833,
+     "color": "white"
+    },
+    {
+     "text": "océanos",
+     "start": 33.833,
+     "end": 34.363,
+     "color": "red"
+    },
+    {
+     "text": "se",
+     "start": 34.363,
+     "end": 34.571,
+     "color": "white"
+    },
+    {
+     "text": "lanzarían",
+     "start": 34.571,
+     "end": 35.101,
+     "color": "white"
+    },
+    {
+     "text": "sobre",
+     "start": 35.101,
+     "end": 35.471,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 35.471,
+     "end": 35.679,
+     "color": "white"
+    },
+    {
+     "text": "costas.",
+     "start": 35.679,
+     "end": 36.145,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 36.353,
+   "end": 40.213,
+   "words": [
+    {
+     "text": "¿El",
+     "start": 36.353,
+     "end": 36.525,
+     "color": "white"
+    },
+    {
+     "text": "único",
+     "start": 36.525,
+     "end": 36.962,
+     "color": "white"
+    },
+    {
+     "text": "lugar",
+     "start": 36.962,
+     "end": 37.267,
+     "color": "white"
+    },
+    {
+     "text": "seguro?",
+     "start": 37.267,
+     "end": 38.04,
+     "color": "yellow"
+    },
+    {
+     "text": "Los",
+     "start": 38.04,
+     "end": 38.212,
+     "color": "white"
+    },
+    {
+     "text": "polos…",
+     "start": 38.212,
+     "end": 38.746,
+     "color": "yellow"
+    },
+    {
+     "text": "donde",
+     "start": 38.746,
+     "end": 39.18,
+     "color": "white"
+    },
+    {
+     "text": "casi",
+     "start": 39.18,
+     "end": 39.485,
+     "color": "white"
+    },
+    {
+     "text": "no",
+     "start": 39.485,
+     "end": 39.657,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 39.657,
+     "end": 39.829,
+     "color": "white"
+    },
+    {
+     "text": "mueves.",
+     "start": 39.829,
+     "end": 40.213,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 40.436,
+   "end": 42.849,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 40.436,
+     "end": 40.783,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 40.783,
+     "end": 40.979,
+     "color": "white"
+    },
+    {
+     "text": "peor",
+     "start": 40.979,
+     "end": 41.175,
+     "color": "red"
+    },
+    {
+     "text": "llega",
+     "start": 41.175,
+     "end": 41.522,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 41.522,
+     "end": 41.718,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 41.718,
+     "end": 41.914,
+     "color": "white"
+    },
+    {
+     "text": "segundo",
+     "start": 41.914,
+     "end": 42.412,
+     "color": "yellow"
+    },
+    {
+     "text": "cinco.",
+     "start": 42.412,
+     "end": 42.849,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 43.075,
+   "end": 49.601,
+   "words": [
+    {
+     "text": "Cuando",
+     "start": 43.075,
+     "end": 43.386,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 43.386,
+     "end": 43.561,
+     "color": "white"
+    },
+    {
+     "text": "Tierra",
+     "start": 43.561,
+     "end": 43.872,
+     "color": "white"
+    },
+    {
+     "text": "vuelve",
+     "start": 43.872,
+     "end": 44.182,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 44.182,
+     "end": 44.358,
+     "color": "white"
+    },
+    {
+     "text": "girar,",
+     "start": 44.358,
+     "end": 44.888,
+     "color": "yellow"
+    },
+    {
+     "text": "todo",
+     "start": 44.888,
+     "end": 45.198,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 45.198,
+     "end": 45.374,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 45.374,
+     "end": 45.549,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 45.549,
+     "end": 45.725,
+     "color": "white"
+    },
+    {
+     "text": "había",
+     "start": 45.725,
+     "end": 46.036,
+     "color": "white"
+    },
+    {
+     "text": "detenido",
+     "start": 46.036,
+     "end": 46.616,
+     "color": "white"
+    },
+    {
+     "text": "recibe",
+     "start": 46.616,
+     "end": 47.062,
+     "color": "white"
+    },
+    {
+     "text": "el",
+     "start": 47.062,
+     "end": 47.237,
+     "color": "white"
+    },
+    {
+     "text": "golpe",
+     "start": 47.237,
+     "end": 47.646,
+     "color": "red"
+    },
+    {
+     "text": "otra",
+     "start": 47.646,
+     "end": 47.957,
+     "color": "white"
+    },
+    {
+     "text": "vez…",
+     "start": 47.957,
+     "end": 48.377,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 48.377,
+     "end": 48.553,
+     "color": "white"
+    },
+    {
+     "text": "sentido",
+     "start": 48.553,
+     "end": 49.074,
+     "color": "white"
+    },
+    {
+     "text": "contrario.",
+     "start": 49.074,
+     "end": 49.601,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 49.891,
+   "end": 53.109,
+   "words": [
+    {
+     "text": "Tranquilo:",
+     "start": 49.891,
+     "end": 50.622,
+     "color": "white"
+    },
+    {
+     "text": "nada",
+     "start": 50.622,
+     "end": 50.928,
+     "color": "yellow"
+    },
+    {
+     "text": "conocido",
+     "start": 50.928,
+     "end": 51.5,
+     "color": "white"
+    },
+    {
+     "text": "puede",
+     "start": 51.5,
+     "end": 51.806,
+     "color": "white"
+    },
+    {
+     "text": "frenar",
+     "start": 51.806,
+     "end": 52.112,
+     "color": "white"
+    },
+    {
+     "text": "al",
+     "start": 52.112,
+     "end": 52.285,
+     "color": "white"
+    },
+    {
+     "text": "planeta",
+     "start": 52.285,
+     "end": 52.723,
+     "color": "white"
+    },
+    {
+     "text": "así.",
+     "start": 52.723,
+     "end": 53.109,
+     "color": "white"
+    }
+   ]
+  }
+ ]
+}

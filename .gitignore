@@ -1,0 +1,21 @@
+node_modules
+dist
+.DS_Store
+.env
+.env.*
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Downloaded speech models (ASR/TTS)
+.asr
+.tts
+
+# Generated audio mixes (rebuild with npm run audio:00X)
+public/audio/**/mix_*.wav
+public/audio/**/musica_y_efectos*.wav
+
+# Rendered videos and archives
+*.mp4
+!src/**/*.mp4
+*.zip

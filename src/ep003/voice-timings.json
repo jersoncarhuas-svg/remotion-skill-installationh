@@ -1,0 +1,1031 @@
+{
+ "duration": 66.0,
+ "voiceEnd": 64.031,
+ "lines": [
+  {
+   "i": 0,
+   "start": 0.05,
+   "end": 6.906,
+   "words": [
+    {
+     "text": "Una",
+     "start": 0.05,
+     "end": 0.367,
+     "color": "white"
+    },
+    {
+     "text": "ballena",
+     "start": 0.367,
+     "end": 0.822,
+     "color": "red"
+    },
+    {
+     "text": "acaba",
+     "start": 0.822,
+     "end": 1.277,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 1.277,
+     "end": 1.457,
+     "color": "white"
+    },
+    {
+     "text": "atraparte",
+     "start": 1.457,
+     "end": 2.049,
+     "color": "yellow"
+    },
+    {
+     "text": "con",
+     "start": 2.049,
+     "end": 2.229,
+     "color": "white"
+    },
+    {
+     "text": "su",
+     "start": 2.229,
+     "end": 2.408,
+     "color": "white"
+    },
+    {
+     "text": "enorme",
+     "start": 2.408,
+     "end": 2.863,
+     "color": "white"
+    },
+    {
+     "text": "boca.",
+     "start": 2.863,
+     "end": 3.629,
+     "color": "yellow"
+    },
+    {
+     "text": "Todo",
+     "start": 3.629,
+     "end": 3.946,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 3.946,
+     "end": 4.125,
+     "color": "white"
+    },
+    {
+     "text": "vuelve",
+     "start": 4.125,
+     "end": 4.443,
+     "color": "white"
+    },
+    {
+     "text": "oscuro…",
+     "start": 4.443,
+     "end": 5.274,
+     "color": "red"
+    },
+    {
+     "text": "y",
+     "start": 5.274,
+     "end": 5.316,
+     "color": "white"
+    },
+    {
+     "text": "apenas",
+     "start": 5.316,
+     "end": 5.973,
+     "color": "white"
+    },
+    {
+     "text": "puedes",
+     "start": 5.973,
+     "end": 6.29,
+     "color": "white"
+    },
+    {
+     "text": "respirar.",
+     "start": 6.29,
+     "end": 6.906,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "start": 7.256,
+   "end": 12.566,
+   "words": [
+    {
+     "text": "Intentas",
+     "start": 7.256,
+     "end": 7.786,
+     "color": "white"
+    },
+    {
+     "text": "escapar,",
+     "start": 7.786,
+     "end": 8.413,
+     "color": "yellow"
+    },
+    {
+     "text": "pero",
+     "start": 8.413,
+     "end": 8.859,
+     "color": "white"
+    },
+    {
+     "text": "estás",
+     "start": 8.859,
+     "end": 9.229,
+     "color": "white"
+    },
+    {
+     "text": "rodeado",
+     "start": 9.229,
+     "end": 9.759,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 9.759,
+     "end": 9.968,
+     "color": "white"
+    },
+    {
+     "text": "agua…",
+     "start": 9.968,
+     "end": 10.674,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 10.674,
+     "end": 10.723,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 10.723,
+     "end": 10.932,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 10.932,
+     "end": 11.301,
+     "color": "white"
+    },
+    {
+     "text": "lengua",
+     "start": 11.301,
+     "end": 11.671,
+     "color": "red"
+    },
+    {
+     "text": "gigantesca.",
+     "start": 11.671,
+     "end": 12.566,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "start": 12.925,
+   "end": 15.733,
+   "words": [
+    {
+     "text": "Sin",
+     "start": 12.925,
+     "end": 13.126,
+     "color": "white"
+    },
+    {
+     "text": "embargo,",
+     "start": 13.126,
+     "end": 13.946,
+     "color": "white"
+    },
+    {
+     "text": "hay",
+     "start": 13.946,
+     "end": 14.147,
+     "color": "white"
+    },
+    {
+     "text": "algo",
+     "start": 14.147,
+     "end": 14.502,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 14.502,
+     "end": 14.703,
+     "color": "white"
+    },
+    {
+     "text": "podría",
+     "start": 14.703,
+     "end": 15.058,
+     "color": "white"
+    },
+    {
+     "text": "salvarte.",
+     "start": 15.058,
+     "end": 15.733,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "start": 16.018,
+   "end": 24.58,
+   "words": [
+    {
+     "text": "Si",
+     "start": 16.018,
+     "end": 16.179,
+     "color": "white"
+    },
+    {
+     "text": "fuera",
+     "start": 16.179,
+     "end": 16.463,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 16.463,
+     "end": 16.747,
+     "color": "white"
+    },
+    {
+     "text": "ballena",
+     "start": 16.747,
+     "end": 17.154,
+     "color": "white"
+    },
+    {
+     "text": "jorobada,",
+     "start": 17.154,
+     "end": 17.864,
+     "color": "yellow"
+    },
+    {
+     "text": "su",
+     "start": 17.864,
+     "end": 18.025,
+     "color": "white"
+    },
+    {
+     "text": "garganta",
+     "start": 18.025,
+     "end": 18.433,
+     "color": "red"
+    },
+    {
+     "text": "sería",
+     "start": 18.433,
+     "end": 18.717,
+     "color": "white"
+    },
+    {
+     "text": "demasiado",
+     "start": 18.717,
+     "end": 19.248,
+     "color": "white"
+    },
+    {
+     "text": "estrecha",
+     "start": 19.248,
+     "end": 19.656,
+     "color": "yellow"
+    },
+    {
+     "text": "para",
+     "start": 19.656,
+     "end": 19.94,
+     "color": "white"
+    },
+    {
+     "text": "tragarte:",
+     "start": 19.94,
+     "end": 20.496,
+     "color": "white"
+    },
+    {
+     "text": "apenas",
+     "start": 20.496,
+     "end": 21.258,
+     "color": "white"
+    },
+    {
+     "text": "del",
+     "start": 21.258,
+     "end": 21.419,
+     "color": "white"
+    },
+    {
+     "text": "tamaño",
+     "start": 21.419,
+     "end": 21.827,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 21.827,
+     "end": 21.987,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 21.987,
+     "end": 22.148,
+     "color": "white"
+    },
+    {
+     "text": "puño.",
+     "start": 22.148,
+     "end": 22.506,
+     "color": "red"
+    },
+    {
+     "text": "Lo",
+     "start": 22.506,
+     "end": 22.925,
+     "color": "white"
+    },
+    {
+     "text": "más",
+     "start": 22.925,
+     "end": 23.085,
+     "color": "white"
+    },
+    {
+     "text": "probable",
+     "start": 23.085,
+     "end": 23.493,
+     "color": "white"
+    },
+    {
+     "text": "es",
+     "start": 23.493,
+     "end": 23.654,
+     "color": "white"
+    },
+    {
+     "text": "que",
+     "start": 23.654,
+     "end": 23.814,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 23.814,
+     "end": 23.975,
+     "color": "white"
+    },
+    {
+     "text": "escupiera…",
+     "start": 23.975,
+     "end": 24.58,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "start": 24.794,
+   "end": 29.97,
+   "words": [
+    {
+     "text": "como",
+     "start": 24.794,
+     "end": 25.09,
+     "color": "white"
+    },
+    {
+     "text": "al",
+     "start": 25.09,
+     "end": 25.257,
+     "color": "white"
+    },
+    {
+     "text": "kayakista",
+     "start": 25.257,
+     "end": 25.811,
+     "color": "yellow"
+    },
+    {
+     "text": "que",
+     "start": 25.811,
+     "end": 25.978,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 25.978,
+     "end": 26.274,
+     "color": "white"
+    },
+    {
+     "text": "jorobada",
+     "start": 26.274,
+     "end": 26.828,
+     "color": "white"
+    },
+    {
+     "text": "atrapó",
+     "start": 26.828,
+     "end": 27.252,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 27.252,
+     "end": 27.42,
+     "color": "white"
+    },
+    {
+     "text": "Chile",
+     "start": 27.42,
+     "end": 27.716,
+     "color": "yellow"
+    },
+    {
+     "text": "en",
+     "start": 27.716,
+     "end": 27.883,
+     "color": "white"
+    },
+    {
+     "text": "2025,",
+     "start": 27.883,
+     "end": 28.889,
+     "color": "yellow"
+    },
+    {
+     "text": "y",
+     "start": 28.889,
+     "end": 28.927,
+     "color": "white"
+    },
+    {
+     "text": "soltó",
+     "start": 28.927,
+     "end": 29.301,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 29.301,
+     "end": 29.468,
+     "color": "white"
+    },
+    {
+     "text": "segundos.",
+     "start": 29.468,
+     "end": 29.97,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "start": 30.219,
+   "end": 33.758,
+   "words": [
+    {
+     "text": "Pero",
+     "start": 30.219,
+     "end": 30.536,
+     "color": "white"
+    },
+    {
+     "text": "si",
+     "start": 30.536,
+     "end": 30.715,
+     "color": "white"
+    },
+    {
+     "text": "fuera",
+     "start": 30.715,
+     "end": 31.031,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 31.031,
+     "end": 31.21,
+     "color": "white"
+    },
+    {
+     "text": "cachalote…",
+     "start": 31.21,
+     "end": 32.133,
+     "color": "red"
+    },
+    {
+     "text": "la",
+     "start": 32.133,
+     "end": 32.312,
+     "color": "white"
+    },
+    {
+     "text": "historia",
+     "start": 32.312,
+     "end": 32.767,
+     "color": "white"
+    },
+    {
+     "text": "sería",
+     "start": 32.767,
+     "end": 33.083,
+     "color": "white"
+    },
+    {
+     "text": "diferente.",
+     "start": 33.083,
+     "end": 33.758,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "start": 34.012,
+   "end": 41.458,
+   "words": [
+    {
+     "text": "Es",
+     "start": 34.012,
+     "end": 34.2,
+     "color": "white"
+    },
+    {
+     "text": "la",
+     "start": 34.2,
+     "end": 34.387,
+     "color": "white"
+    },
+    {
+     "text": "única",
+     "start": 34.387,
+     "end": 34.863,
+     "color": "yellow"
+    },
+    {
+     "text": "ballena",
+     "start": 34.863,
+     "end": 35.339,
+     "color": "white"
+    },
+    {
+     "text": "con",
+     "start": 35.339,
+     "end": 35.527,
+     "color": "white"
+    },
+    {
+     "text": "una",
+     "start": 35.527,
+     "end": 35.859,
+     "color": "white"
+    },
+    {
+     "text": "garganta",
+     "start": 35.859,
+     "end": 36.513,
+     "color": "white"
+    },
+    {
+     "text": "tan",
+     "start": 36.513,
+     "end": 36.701,
+     "color": "white"
+    },
+    {
+     "text": "grande",
+     "start": 36.701,
+     "end": 37.033,
+     "color": "white"
+    },
+    {
+     "text": "como",
+     "start": 37.033,
+     "end": 37.364,
+     "color": "white"
+    },
+    {
+     "text": "para",
+     "start": 37.364,
+     "end": 37.696,
+     "color": "white"
+    },
+    {
+     "text": "tragarte",
+     "start": 37.696,
+     "end": 38.325,
+     "color": "red"
+    },
+    {
+     "text": "entero.",
+     "start": 38.325,
+     "end": 39.103,
+     "color": "red"
+    },
+    {
+     "text": "Se",
+     "start": 39.103,
+     "end": 39.291,
+     "color": "white"
+    },
+    {
+     "text": "traga",
+     "start": 39.291,
+     "end": 39.623,
+     "color": "white"
+    },
+    {
+     "text": "calamares",
+     "start": 39.623,
+     "end": 40.243,
+     "color": "yellow"
+    },
+    {
+     "text": "gigantes",
+     "start": 40.243,
+     "end": 40.719,
+     "color": "yellow"
+    },
+    {
+     "text": "completos.",
+     "start": 40.719,
+     "end": 41.458,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "start": 41.679,
+   "end": 48.053,
+   "words": [
+    {
+     "text": "Dentro",
+     "start": 41.679,
+     "end": 42.016,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 42.016,
+     "end": 42.207,
+     "color": "white"
+    },
+    {
+     "text": "su",
+     "start": 42.207,
+     "end": 42.397,
+     "color": "white"
+    },
+    {
+     "text": "estómago,",
+     "start": 42.397,
+     "end": 43.115,
+     "color": "yellow"
+    },
+    {
+     "text": "sin",
+     "start": 43.115,
+     "end": 43.306,
+     "color": "white"
+    },
+    {
+     "text": "oxígeno",
+     "start": 43.306,
+     "end": 43.936,
+     "color": "red"
+    },
+    {
+     "text": "y",
+     "start": 43.936,
+     "end": 43.98,
+     "color": "white"
+    },
+    {
+     "text": "rodeado",
+     "start": 43.98,
+     "end": 44.463,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 44.463,
+     "end": 44.654,
+     "color": "white"
+    },
+    {
+     "text": "jugos",
+     "start": 44.654,
+     "end": 44.991,
+     "color": "white"
+    },
+    {
+     "text": "digestivos,",
+     "start": 44.991,
+     "end": 45.87,
+     "color": "yellow"
+    },
+    {
+     "text": "sobrevivir",
+     "start": 45.87,
+     "end": 46.5,
+     "color": "white"
+    },
+    {
+     "text": "sería",
+     "start": 46.5,
+     "end": 46.998,
+     "color": "white"
+    },
+    {
+     "text": "casi",
+     "start": 46.998,
+     "end": 47.335,
+     "color": "white"
+    },
+    {
+     "text": "imposible.",
+     "start": 47.335,
+     "end": 48.053,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "start": 48.308,
+   "end": 54.86,
+   "words": [
+    {
+     "text": "Y",
+     "start": 48.308,
+     "end": 48.349,
+     "color": "white"
+    },
+    {
+     "text": "no:",
+     "start": 48.349,
+     "end": 48.609,
+     "color": "white"
+    },
+    {
+     "text": "encender",
+     "start": 48.609,
+     "end": 49.274,
+     "color": "white"
+    },
+    {
+     "text": "un",
+     "start": 49.274,
+     "end": 49.452,
+     "color": "white"
+    },
+    {
+     "text": "fósforo",
+     "start": 49.452,
+     "end": 49.904,
+     "color": "yellow"
+    },
+    {
+     "text": "como",
+     "start": 49.904,
+     "end": 50.219,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 50.219,
+     "end": 50.397,
+     "color": "white"
+    },
+    {
+     "text": "las",
+     "start": 50.397,
+     "end": 50.575,
+     "color": "white"
+    },
+    {
+     "text": "películas",
+     "start": 50.575,
+     "end": 51.164,
+     "color": "yellow"
+    },
+    {
+     "text": "no",
+     "start": 51.164,
+     "end": 51.342,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 51.342,
+     "end": 51.52,
+     "color": "white"
+    },
+    {
+     "text": "salvaría.",
+     "start": 51.52,
+     "end": 52.278,
+     "color": "white"
+    },
+    {
+     "text": "Sin",
+     "start": 52.278,
+     "end": 52.456,
+     "color": "white"
+    },
+    {
+     "text": "oxígeno…",
+     "start": 52.456,
+     "end": 53.127,
+     "color": "red"
+    },
+    {
+     "text": "ni",
+     "start": 53.127,
+     "end": 53.487,
+     "color": "white"
+    },
+    {
+     "text": "siquiera",
+     "start": 53.487,
+     "end": 54.011,
+     "color": "white"
+    },
+    {
+     "text": "se",
+     "start": 54.011,
+     "end": 54.189,
+     "color": "white"
+    },
+    {
+     "text": "encendería.",
+     "start": 54.189,
+     "end": 54.86,
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "start": 55.139,
+   "end": 58.89,
+   "words": [
+    {
+     "text": "Ahora",
+     "start": 55.139,
+     "end": 55.551,
+     "color": "white"
+    },
+    {
+     "text": "dime:",
+     "start": 55.551,
+     "end": 56.122,
+     "color": "white"
+    },
+    {
+     "text": "¿volverías",
+     "start": 56.122,
+     "end": 56.534,
+     "color": "white"
+    },
+    {
+     "text": "a",
+     "start": 56.534,
+     "end": 56.696,
+     "color": "white"
+    },
+    {
+     "text": "nadar",
+     "start": 56.696,
+     "end": 56.983,
+     "color": "white"
+    },
+    {
+     "text": "en",
+     "start": 56.983,
+     "end": 57.145,
+     "color": "white"
+    },
+    {
+     "text": "mar",
+     "start": 57.145,
+     "end": 57.307,
+     "color": "yellow"
+    },
+    {
+     "text": "abierto",
+     "start": 57.307,
+     "end": 57.718,
+     "color": "yellow"
+    },
+    {
+     "text": "después",
+     "start": 57.718,
+     "end": 58.079,
+     "color": "white"
+    },
+    {
+     "text": "de",
+     "start": 58.079,
+     "end": 58.242,
+     "color": "white"
+    },
+    {
+     "text": "saber",
+     "start": 58.242,
+     "end": 58.528,
+     "color": "white"
+    },
+    {
+     "text": "esto?",
+     "start": 58.528,
+     "end": 58.89,
+     "color": "white"
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "start": 59.248,
+   "end": 64.031,
+   "words": [
+    {
+     "text": "Tú",
+     "start": 59.248,
+     "end": 59.432,
+     "color": "white"
+    },
+    {
+     "text": "imaginas",
+     "start": 59.432,
+     "end": 60.041,
+     "color": "white"
+    },
+    {
+     "text": "lo",
+     "start": 60.041,
+     "end": 60.226,
+     "color": "white"
+    },
+    {
+     "text": "imposible.",
+     "start": 60.226,
+     "end": 61.119,
+     "color": "yellow"
+    },
+    {
+     "text": "Nosotros",
+     "start": 61.119,
+     "end": 61.587,
+     "color": "white"
+    },
+    {
+     "text": "te",
+     "start": 61.587,
+     "end": 61.771,
+     "color": "white"
+    },
+    {
+     "text": "mostramos",
+     "start": 61.771,
+     "end": 62.238,
+     "color": "white"
+    },
+    {
+     "text": "qué",
+     "start": 62.238,
+     "end": 62.529,
+     "color": "white"
+    },
+    {
+     "text": "pasaría.",
+     "start": 62.529,
+     "end": 63.082,
+     "color": "yellow"
+    },
+    {
+     "text": "Suscríbete.",
+     "start": 63.082,
+     "end": 64.031,
+     "color": "red"
+    }
+   ]
+  }
+ ]
+}
